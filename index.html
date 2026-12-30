@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>МОНОЛИТ — автосервис полного цикла в Москве</title>
+  <meta name="description" content="МОНОЛИТ — независимый автосервис в Москве: диагностика, ТО, ходовая, двигатель, электрика и детейлинг. Фиксируем смету до начала работ. Гарантия 12 месяцев.">
+  <meta name="theme-color" content="#F2EEE5">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="МОНОЛИТ — ремонт без сюрпризов">
+  <meta property="og:description" content="Диагностика, ремонт и обслуживание автомобилей любых марок. Москва, Южнопортовая ул., 14, стр. 2.">
+  <meta property="og:image" content="assets/img/hero.webp">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/oswald-600-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/onest-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <!-- Icon sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-ur" viewBox="0 0 24 24">
+      <path d="M6 18 18 6M8 6h10v10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24">
+      <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24">
+      <path d="M20 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24">
+      <path d="M12 20V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m4.5 12.5 5 5L19.5 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="МОНОЛИТ — в начало страницы">
+        <span class="logo-mark" aria-hidden="true">М</span>
+        <span class="logo-text">
+          <span class="logo-name">МОНОЛИТ</span>
+          <span class="logo-sub">автосервис / Москва</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#about">О сервисе</a>
+        <a href="#works">Работы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+74951204747">+7 (495) 120-47-47</a>
+        <a class="btn btn--dark btn--sm header-cta" href="#contact">
+          Записаться
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"></use></svg>
+        </a>
+        <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Мобильная навигация">
+      <a href="#services"><span>Услуги</span><em>01</em></a>
+      <a href="#about"><span>О сервисе</span><em>02</em></a>
+      <a href="#works"><span>Работы</span><em>03</em></a>
+      <a href="#contact"><span>Запись</span><em>04</em></a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a class="mobile-phone" href="tel:+74951204747">+7 (495) 120-47-47</a>
+      <p class="mobile-address">Москва, Южнопортовая ул., 14, стр. 2<br>Пн–Сб 09:00–21:00 · Вс 10:00–18:00</p>
+      <a class="btn btn--dark btn--lg" href="#contact">Записаться на диагностику <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"></use></svg></a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-reveal>
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Независимый автосервис · Москва · с 2013 года
+          </p>
+          <h1 class="hero-title" id="hero-title" data-reveal style="--delay: 70ms">
+            <span class="hero-line">Ремонт</span>
+            <span class="hero-line hero-line--outline">без</span>
+            <span class="hero-line">сюрпризов.</span>
+          </h1>
+          <p class="hero-lead" data-reveal style="--delay: 140ms">
+            Диагностика, ремонт и обслуживание автомобилей любых марок. Называем точную стоимость до начала работ и даём 12 месяцев гарантии — без мелкого шрифта.
+          </p>
+          <div class="hero-actions" data-reveal style="--delay: 210ms">
+            <a class="btn btn--dark btn--lg" href="#contact">
+              Записаться на диагностику
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"></use></svg>
+            </a>
+            <a class="btn btn--ghost btn--lg" href="#works">
+              Смотреть работы
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+            </a>
+          </div>
+          <p class="hero-note" data-reveal style="--delay: 280ms">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Сегодня есть свободные окна на подъёмнике
+          </p>
+        </div>
+
+        <div class="hero-visual" data-reveal style="--delay: 150ms">
+          <figure class="hero-photo">
+            <img src="assets/img/hero.webp" alt="Мастер МОНОЛИТ проверяет колесо автомобиля, поднятого на подъёмнике" width="1600" height="1066" fetchpriority="high" decoding="async">
+            <figcaption class="hero-photo-caption">
+              <span>Цех №1</span>
+              <span>сейчас в работе</span>
+            </figcaption>
+          </figure>
+          <div class="hero-badge" aria-hidden="true">
+            <span class="hero-badge-num">12</span>
+            <span class="hero-badge-text">месяцев<br>гарантии</span>
+          </div>
+          <div class="hero-tag">
+            <span class="hero-tag-label">Сейчас в цеху</span>
+            <span class="hero-tag-value">BMW X5 · ходовая</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <dl class="hero-stats" data-reveal style="--delay: 200ms">
+          <div class="stat">
+            <dt>лет в одном цехе</dt>
+            <dd>12</dd>
+          </div>
+          <div class="stat">
+            <dt>ремонтов с 2013 года</dt>
+            <dd>18 400+</dd>
+          </div>
+          <div class="stat">
+            <dt>средняя оценка клиентов</dt>
+            <dd>4.9 / 5</dd>
+          </div>
+          <div class="stat">
+            <dt>гарантия на работы и запчасти</dt>
+            <dd>12 мес.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-item">ТО и регламент</span><span class="marquee-sep"></span>
+          <span class="marquee-item">Компьютерная диагностика</span><span class="marquee-sep"></span>
+          <span class="marquee-item">Ходовая и тормоза</span><span class="marquee-sep"></span>
+          <span class="marquee-item">Двигатель и КПП</span><span class="marquee-sep"></span>
+          <span class="marquee-item">Электрика</span><span class="marquee-sep"></span>
+          <span class="marquee-item">Полировка и детейлинг</span><span class="marquee-sep"></span>
+        </div>
+        <div class="marquee-group">
+          <span class="marquee-item">ТО и регламент</span><span class="marquee-sep"></span>
+          <span class="marquee-item">Компьютерная диагностика</span><span class="marquee-sep"></span>
+          <span class="marquee-item">Ходовая и тормоза</span><span class="marquee-sep"></span>
+          <span class="marquee-item">Двигатель и КПП</span><span class="marquee-sep"></span>
+          <span class="marquee-item">Электрика</span><span class="marquee-sep"></span>
+          <span class="marquee-item">Полировка и детейлинг</span><span class="marquee-sep"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-head">
+          <div class="section-head-top">
+            <span class="section-index">01</span>
+            <span class="section-kicker">Услуги</span>
+            <span class="section-line" aria-hidden="true"></span>
+          </div>
+          <div class="section-head-grid">
+            <h2 class="section-title" id="services-title" data-reveal>Что мы<br>делаем</h2>
+            <div class="section-intro" data-reveal style="--delay: 100ms">
+              <p>От планового ТО до капитального ремонта и детейлинга. Работаем с любыми марками, включая редкие и негарантийные.</p>
+              <p>Точную стоимость называем после диагностики. Если ремонт делаете у нас — диагностика бесплатна.</p>
+              <p class="section-hint">Нажмите на услугу — она подставится в форму записи</p>
+            </div>
+          </div>
+        </header>
+
+        <div class="service-list">
+          <a class="service-row" href="#contact" data-service="Компьютерная диагностика" data-reveal>
+            <span class="service-num">01</span>
+            <span class="service-name">Компьютерная диагностика</span>
+            <span class="service-desc">Считываем ошибки, смотрим параметры датчиков в реальном времени и находим причину, а не следствие.</span>
+            <span class="service-price"><span>от</span> 2 500 ₽</span>
+            <span class="service-arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-ur"></use></svg></span>
+          </a>
+          <a class="service-row" href="#contact" data-service="ТО и замена расходников" data-reveal style="--delay: 50ms">
+            <span class="service-num">02</span>
+            <span class="service-name">ТО и замена расходников</span>
+            <span class="service-desc">Масло, фильтры, свечи, ремни и жидкости — по регламенту производителя, с отметкой в сервисной книжке.</span>
+            <span class="service-price"><span>от</span> 4 900 ₽</span>
+            <span class="service-arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-ur"></use></svg></span>
+          </a>
+          <a class="service-row" href="#contact" data-service="Ходовая и тормоза" data-reveal style="--delay: 100ms">
+            <span class="service-num">03</span>
+            <span class="service-name">Ходовая и тормоза</span>
+            <span class="service-desc">Диагностика на подъёмнике, замена рычагов, амортизаторов, ступиц, тормозных колодок и дисков.</span>
+            <span class="service-price"><span>от</span> 3 500 ₽</span>
+            <span class="service-arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-ur"></use></svg></span>
+          </a>
+          <a class="service-row" href="#contact" data-service="Двигатель и КПП" data-reveal style="--delay: 150ms">
+            <span class="service-num">04</span>
+            <span class="service-name">Двигатель и КПП</span>
+            <span class="service-desc">От замены прокладок до капитального ремонта. Дефектовка с фото и согласование сметы до старта работ.</span>
+            <span class="service-price"><span>от</span> 12 000 ₽</span>
+            <span class="service-arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-ur"></use></svg></span>
+          </a>
+          <a class="service-row" href="#contact" data-service="Электрика и электроника" data-reveal style="--delay: 200ms">
+            <span class="service-num">05</span>
+            <span class="service-name">Электрика и электроника</span>
+            <span class="service-desc">Ищем утечки тока и плавающие неисправности, ремонтируем проводку, ставим и адаптируем оборудование.</span>
+            <span class="service-price"><span>от</span> 3 000 ₽</span>
+            <span class="service-arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-ur"></use></svg></span>
+          </a>
+          <a class="service-row" href="#contact" data-service="Полировка и детейлинг" data-reveal style="--delay: 250ms">
+            <span class="service-num">06</span>
+            <span class="service-name">Полировка и детейлинг</span>
+            <span class="service-desc">Полировка кузова и оптики, химчистка салона, керамические и защитные составы. Без «жидкого стекла» из автомагазина.</span>
+            <span class="service-price"><span>от</span> 7 500 ₽</span>
+            <span class="service-arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-ur"></use></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-visual" data-reveal>
+          <figure class="about-photo">
+            <img src="assets/img/about.webp" alt="Автомобиль на подъёмнике в цехе МОНОЛИТ, мастер в тёмной рабочей форме" width="1600" height="2400" loading="lazy" decoding="async">
+          </figure>
+          <div class="about-plate" aria-hidden="true">
+            <span class="about-plate-num">9</span>
+            <span>мастеров<br>в штате</span>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <div class="section-head-top">
+            <span class="section-index">02</span>
+            <span class="section-kicker">О сервисе</span>
+            <span class="section-line" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-title" id="about-title" data-reveal>Не сеть.<br>Один цех.</h2>
+          <div class="about-text" data-reveal style="--delay: 80ms">
+            <p class="about-lead">«МОНОЛИТ» — независимый автосервис на юге Москвы. Без франшизы, колл-центра и навязанных работ: только один цех, шесть подъёмников и мастера, которые работают здесь со дня открытия.</p>
+            <p>С 2013 года мы чиним машины по одной схеме: диагностика → согласованная смета → ремонт → фотоотчёт и гарантия. Если по ходу находится что-то ещё, сначала звоним и спрашиваем, а уже потом берём инструмент.</p>
+          </div>
+
+          <ul class="about-points" data-reveal style="--delay: 130ms">
+            <li>
+              <span>01</span>
+              <div>
+                <strong>Смета до старта</strong>
+                <p>Фиксируем стоимость в заказ-наряде. Итог не меняется без вашего согласия.</p>
+              </div>
+            </li>
+            <li>
+              <span>02</span>
+              <div>
+                <strong>Фотоотчёт по работам</strong>
+                <p>Показываем, что и зачем меняем: фото до, в процессе и после.</p>
+              </div>
+            </li>
+            <li>
+              <span>03</span>
+              <div>
+                <strong>Гарантия 12 месяцев</strong>
+                <p>На работы и установленные запчасти. Без пробегов и мелких оговорок.</p>
+              </div>
+            </li>
+          </ul>
+
+          <dl class="about-facts" data-reveal style="--delay: 180ms">
+            <div>
+              <dt>Адрес</dt>
+              <dd>Москва, Южнопортовая ул., 14, стр. 2</dd>
+            </div>
+            <div>
+              <dt>Телефон</dt>
+              <dd><a href="tel:+74951204747">+7 (495) 120-47-47</a></dd>
+            </div>
+            <div>
+              <dt>Режим работы</dt>
+              <dd>Пн–Сб 09:00–21:00<br>Вс 10:00–18:00</dd>
+            </div>
+            <div>
+              <dt>Как добраться</dt>
+              <dd>7 минут пешком от м. Кожуховская, своя парковка на 8 машин</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKS / CAROUSEL -->
+    <section class="section works" id="works" aria-labelledby="works-title">
+      <div class="container">
+        <header class="works-head">
+          <div>
+            <div class="section-head-top">
+              <span class="section-index">03</span>
+              <span class="section-kicker">Работы</span>
+              <span class="section-line" aria-hidden="true"></span>
+            </div>
+            <h2 class="section-title section-title--md" id="works-title" data-reveal>Работы, которые<br>говорят сами</h2>
+          </div>
+          <p class="works-intro" data-reveal style="--delay: 100ms">Шесть историй из нашего цеха — от планового ТО до проекта, который занял шесть недель. Листайте вручную или подождите: карусель переключится сама.</p>
+        </header>
+
+        <div class="carousel" id="works-carousel" role="region" aria-roledescription="карусель" aria-label="Примеры выполненных работ" tabindex="0" data-reveal>
+          <div class="carousel-stage">
+            <div class="carousel-viewport">
+              <div class="carousel-track">
+                <figure class="carousel-slide is-active" data-slide="0" role="group" aria-roledescription="слайд" aria-label="1 из 6: Плановое ТО, Range Rover Sport">
+                  <img src="assets/img/work-1.webp" alt="Белый Range Rover Sport на подъёмнике в чистом цехе автосервиса" width="1600" height="1066" loading="lazy" decoding="async">
+                  <figcaption class="slide-tag"><span>01</span> Плановое ТО</figcaption>
+                </figure>
+                <figure class="carousel-slide" data-slide="1" role="group" aria-roledescription="слайд" aria-label="2 из 6: Ходовая и тормоза, BMW X5">
+                  <img src="assets/img/work-2.webp" alt="Белый BMW X5 на подъёмнике: крупный план заднего колеса" width="1600" height="1066" loading="lazy" decoding="async">
+                  <figcaption class="slide-tag"><span>02</span> Ходовая и тормоза</figcaption>
+                </figure>
+                <figure class="carousel-slide" data-slide="2" role="group" aria-roledescription="слайд" aria-label="3 из 6: Капитальный ремонт двигателя, Audi A6">
+                  <img src="assets/img/work-3.webp" alt="Мастер работает с двигателем Audi: крупный план моторного отсека" width="1600" height="1066" loading="lazy" decoding="async">
+                  <figcaption class="slide-tag"><span>03</span> Капитальный ремонт ДВС</figcaption>
+                </figure>
+                <figure class="carousel-slide" data-slide="3" role="group" aria-roledescription="слайд" aria-label="4 из 6: Полировка оптики, Volvo XC90">
+                  <img src="assets/img/work-4.webp" alt="Полировка передней оптики Volvo: мастер работает шлифовальной машинкой" width="1600" height="1066" loading="lazy" decoding="async">
+                  <figcaption class="slide-tag"><span>04</span> Полировка оптики</figcaption>
+                </figure>
+                <figure class="carousel-slide" data-slide="4" role="group" aria-roledescription="слайд" aria-label="5 из 6: Реставрация моторного отсека, BMW E30">
+                  <img src="assets/img/work-5.webp" alt="Реставрация моторного отсека BMW E30: два мастера у автомобиля с открытым капотом" width="1600" height="1200" loading="lazy" decoding="async">
+                  <figcaption class="slide-tag"><span>05</span> Реставрация моторного отсека</figcaption>
+                </figure>
+                <figure class="carousel-slide" data-slide="5" role="group" aria-roledescription="слайд" aria-label="6 из 6: Детейлинг кузова и салона, Mercedes-Benz G-Class">
+                  <img src="assets/img/work-6.webp" alt="Мастер полирует кузов Mercedes-Benz G-Class в детейлинг-зоне" width="1600" height="1066" loading="lazy" decoding="async">
+                  <figcaption class="slide-tag"><span>06</span> Детейлинг</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <div class="carousel-panel">
+              <div class="carousel-panels">
+                <article class="carousel-info is-active" data-slide="0" data-service="ТО и замена расходников">
+                  <p class="work-meta">Range Rover Sport · 2021</p>
+                  <h3 class="work-title">Плановое ТО</h3>
+                  <p class="work-desc">Замена масла, всех фильтров, тормозной жидкости и свечей. Проверили 42 пункта и нашли просевшую опору двигателя — заменили в тот же день.</p>
+                  <ul class="work-tags">
+                    <li>ТО</li><li>4 часа</li><li>24 800 ₽</li>
+                  </ul>
+                </article>
+                <article class="carousel-info" data-slide="1" data-service="Ходовая и тормоза">
+                  <p class="work-meta">BMW X5 · 2020</p>
+                  <h3 class="work-title">Ходовая и тормоза</h3>
+                  <p class="work-desc">Диагностика подвески на подъёмнике, замена передних рычагов, тормозных дисков и колодок по кругу. Развал-схождение — в подарок.</p>
+                  <ul class="work-tags">
+                    <li>Ходовая</li><li>6 часов</li><li>38 200 ₽</li>
+                  </ul>
+                </article>
+                <article class="carousel-info" data-slide="2" data-service="Двигатель и КПП">
+                  <p class="work-meta">Audi A6 · 2014 · 3.0 TFSI</p>
+                  <h3 class="work-title">Капитальный ремонт ДВС</h3>
+                  <p class="work-desc">Масложор и задиры в цилиндрах. Расточка блока, новые поршни, замена цепи ГРМ и маслонасоса. После сборки — обкатка и проверка на стенде.</p>
+                  <ul class="work-tags">
+                    <li>ДВС</li><li>9 дней</li><li>164 000 ₽</li>
+                  </ul>
+                </article>
+                <article class="carousel-info" data-slide="3" data-service="Полировка и детейлинг">
+                  <p class="work-meta">Volvo XC90 · 2019</p>
+                  <h3 class="work-title">Полировка оптики</h3>
+                  <p class="work-desc">Сняли помутнение и микроцарапины, нанесли керамический лак. Световой поток вырос почти вдвое — подтвердили на реглоскопе.</p>
+                  <ul class="work-tags">
+                    <li>Оптика</li><li>3 часа</li><li>7 500 ₽</li>
+                  </ul>
+                </article>
+                <article class="carousel-info" data-slide="4" data-service="Двигатель и КПП">
+                  <p class="work-meta">BMW E30 · 1989 · M20</p>
+                  <h3 class="work-title">Реставрация моторного отсека</h3>
+                  <p class="work-desc">Разобрали до кузова, перебрали проводку и топливную систему, собрали M20 с нуля. Проект занял шесть недель — и это того стоило.</p>
+                  <ul class="work-tags">
+                    <li>Проект</li><li>6 недель</li><li>по смете</li>
+                  </ul>
+                </article>
+                <article class="carousel-info" data-slide="5" data-service="Полировка и детейлинг">
+                  <p class="work-meta">Mercedes-Benz G-Class · 2022</p>
+                  <h3 class="work-title">Детейлинг кузова и салона</h3>
+                  <p class="work-desc">Глубокая химчистка кожи и алькантары, полировка кузова в два этапа, керамика на кузов и стёкла. Машина уехала как из шоурума.</p>
+                  <ul class="work-tags">
+                    <li>Детейлинг</li><li>2 дня</li><li>19 500 ₽</li>
+                  </ul>
+                </article>
+              </div>
+
+              <div class="carousel-panel-foot">
+                <a class="btn btn--light carousel-cta" href="#contact" data-service="ТО и замена расходников" aria-label="Хочу так же: Плановое ТО">
+                  Хочу так же
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"></use></svg>
+                </a>
+                <div class="carousel-controls">
+                  <div class="carousel-dots" role="group" aria-label="Выбор слайда">
+                    <button class="carousel-dot is-active" type="button" data-go="0" aria-label="Показать слайд 1: Плановое ТО" aria-current="true"><span></span></button>
+                    <button class="carousel-dot" type="button" data-go="1" aria-label="Показать слайд 2: Ходовая и тормоза"><span></span></button>
+                    <button class="carousel-dot" type="button" data-go="2" aria-label="Показать слайд 3: Капитальный ремонт ДВС"><span></span></button>
+                    <button class="carousel-dot" type="button" data-go="3" aria-label="Показать слайд 4: Полировка оптики"><span></span></button>
+                    <button class="carousel-dot" type="button" data-go="4" aria-label="Показать слайд 5: Реставрация моторного отсека"><span></span></button>
+                    <button class="carousel-dot" type="button" data-go="5" aria-label="Показать слайд 6: Детейлинг кузова и салона"><span></span></button>
+                  </div>
+                  <div class="carousel-nav">
+                    <button class="carousel-btn" type="button" data-dir="-1" aria-label="Предыдущая работа">
+                      <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+                    </button>
+                    <span class="carousel-count" aria-hidden="true"><b class="carousel-current">01</b><span>/</span>06</span>
+                    <button class="carousel-btn" type="button" data-dir="1" aria-label="Следующая работа">
+                      <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="sr-only" id="carousel-status" aria-live="polite">Слайд 1 из 6: Плановое ТО</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <div class="section-head-top">
+            <span class="section-index">04</span>
+            <span class="section-kicker">Запись</span>
+            <span class="section-line" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-title section-title--md" id="contact-title" data-reveal>Запишитесь —<br>остальное<br>сделаем.</h2>
+          <p class="contact-lead" data-reveal style="--delay: 80ms">Оставьте имя и телефон: перезвоним в течение 15 минут в рабочее время, уточним детали и предложим удобное окно. Консультация и первичная диагностика — бесплатно при заказе ремонта.</p>
+          <div class="contact-direct" data-reveal style="--delay: 140ms">
+            <a class="contact-phone" href="tel:+74951204747">+7 (495) 120-47-47</a>
+            <div class="contact-meta">
+              <p><span>Адрес</span>Москва, Южнопортовая ул., 14, стр. 2</p>
+              <p><span>Часы</span>Пн–Сб 09:00–21:00 · Вс 10:00–18:00</p>
+              <p><span>Почта</span><a href="mailto:hello@monolit-service.ru">hello@monolit-service.ru</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap" data-reveal style="--delay: 120ms">
+          <form class="contact-form" id="contact-form" novalidate autocomplete="on">
+            <div class="form-head">
+              <h3>Оставить заявку</h3>
+              <p>Поля со звёздочкой обязательны</p>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">Имя <span aria-hidden="true">*</span></label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required aria-describedby="name-error">
+                <p class="field-error" id="name-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="phone">Телефон <span aria-hidden="true">*</span></label>
+                <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required aria-describedby="phone-error">
+                <p class="field-error" id="phone-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="car">Автомобиль</label>
+                <input id="car" name="car" type="text" autocomplete="off" placeholder="Марка, модель, год">
+              </div>
+              <div class="field">
+                <label for="service">Услуга</label>
+                <select id="service" name="service">
+                  <option value="">Выберите или опишите ниже</option>
+                  <option value="Компьютерная диагностика">Компьютерная диагностика</option>
+                  <option value="ТО и замена расходников">ТО и замена расходников</option>
+                  <option value="Ходовая и тормоза">Ходовая и тормоза</option>
+                  <option value="Двигатель и КПП">Двигатель и КПП</option>
+                  <option value="Электрика и электроника">Электрика и электроника</option>
+                  <option value="Полировка и детейлинг">Полировка и детейлинг</option>
+                  <option value="Другое / не знаю">Другое / не знаю</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label for="message">Комментарий</label>
+                <textarea id="message" name="message" rows="3" placeholder="Что беспокоит? Можно коротко"></textarea>
+              </div>
+              <div class="field field--full field--check">
+                <label class="check" for="consent">
+                  <input type="checkbox" id="consent" name="consent" required aria-describedby="consent-error">
+                  <span class="check-box" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></span>
+                  <span class="check-text">Согласен на обработку персональных данных</span>
+                </label>
+                <p class="field-error" id="consent-error" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="form-foot">
+              <button class="btn btn--dark btn--lg form-submit" type="submit">
+                <span>Отправить заявку</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"></use></svg>
+              </button>
+              <p class="form-note">Не звоним с рекламой и не передаём номер третьим лицам.</p>
+            </div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <div class="success-mark" aria-hidden="true">
+              <svg class="icon"><use href="#i-check"></use></svg>
+            </div>
+            <p class="success-kicker">Заявка принята</p>
+            <h3 class="success-title">Спасибо, <span id="success-name">друг</span>!</h3>
+            <p class="success-text">Перезвоним на номер <strong id="success-phone">+7 (___) ___-__-__</strong> в течение 15 минут в рабочее время. Если срочно — звоните: <a href="tel:+74951204747">+7 (495) 120-47-47</a>.</p>
+            <button class="btn btn--ghost btn--lg" type="button" id="form-reset">Отправить ещё одну</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-topline">
+        <span>МОНОЛИТ · автосервис полного цикла</span>
+        <span>Москва · с 2013 года</span>
+      </div>
+
+      <div class="footer-word" aria-hidden="true">МОНОЛИТ</div>
+
+      <div class="footer-grid">
+        <div class="footer-map">
+          <div class="map-card">
+            <svg class="map-svg" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="map-title map-desc">
+              <title id="map-title">Схема проезда к автосервису МОНОЛИТ</title>
+              <desc id="map-desc">Москва, Южнопортовая улица, 14, строение 2. Семь минут пешком от метро Кожуховская.</desc>
+              <defs>
+                <pattern id="map-blocks" width="88" height="64" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
+                  <rect width="88" height="64" fill="#E9E2D4"/>
+                  <rect x="7" y="7" width="74" height="50" fill="#DCD3C2"/>
+                </pattern>
+                <path id="map-road-label" d="M26 266 L262 215"/>
+              </defs>
+
+              <rect width="640" height="400" fill="#E9E2D4"/>
+              <rect width="640" height="400" fill="url(#map-blocks)" opacity=".92"/>
+
+              <!-- park -->
+              <path d="M520 30 C562 20 608 28 640 48 L640 108 C602 116 558 106 526 88 C510 70 508 48 520 30 Z" fill="#CDCBB5"/>
+              <g fill="#B9B79F">
+                <circle cx="560" cy="58" r="5"/><circle cx="582" cy="72" r="4"/><circle cx="602" cy="54" r="5"/><circle cx="548" cy="80" r="4"/><circle cx="618" cy="84" r="4"/>
+              </g>
+
+              <!-- water -->
+              <path d="M462 400 C484 364 512 346 552 336 C588 328 616 314 640 296 L640 400 Z" fill="#D3C9B5"/>
+              <path d="M462 400 C484 364 512 346 552 336 C588 328 616 314 640 296" fill="none" stroke="#0F0F0E" stroke-width="1.2" opacity=".3"/>
+
+              <!-- minor streets -->
+              <g stroke="#0F0F0E" fill="none" opacity=".5">
+                <path d="M-10 30 H650" stroke-width="2"/>
+                <path d="M222 -10 V410" stroke-width="2"/>
+                <path d="M556 -10 V330" stroke-width="2"/>
+              </g>
+              <!-- main streets -->
+              <g stroke="#0F0F0E" fill="none">
+                <path d="M118 -10 V410" stroke-width="5"/>
+                <path d="M436 -10 V410" stroke-width="5"/>
+                <path d="M532 -10 V330" stroke-width="3"/>
+                <path d="M-10 92 H650" stroke-width="5"/>
+                <path d="M-10 330 H650" stroke-width="3"/>
+              </g>
+
+              <!-- main diagonal: double-line road -->
+              <path d="M-20 272 L660 126" stroke="#0F0F0E" stroke-width="16" fill="none"/>
+              <path d="M-20 272 L660 126" stroke="#EFE9DD" stroke-width="10" fill="none"/>
+              <path d="M-20 272 L660 126" stroke="#0F0F0E" stroke-width="1" stroke-dasharray="9 8" fill="none" opacity=".65"/>
+
+              <!-- labels -->
+              <g class="map-label">
+                <text x="28" y="82">ТТК</text>
+                <text transform="rotate(-90 109 182)" x="109" y="182">УЛ. ТРОФИМОВА</text>
+                <text transform="rotate(-90 427 322)" x="427" y="322">3-Й УГРЕШСКИЙ ПР-Д</text>
+                <text x="584" y="134" text-anchor="middle">ПАРК</text>
+                <text transform="rotate(-11 560 370)" x="560" y="370" class="map-label--light">КОЖУХОВСКИЙ ЗАТОН</text>
+              </g>
+              <text class="map-label" font-size="10" letter-spacing="1.6">
+                <textPath href="#map-road-label" startOffset="0">ЮЖНОПОРТОВАЯ УЛ.</textPath>
+              </text>
+
+              <!-- north arrow -->
+              <g transform="translate(26 26)" fill="none" stroke="#0F0F0E" stroke-width="1.4">
+                <path d="M0 16 V-4 M-4 1 L0 -4 L4 1"/>
+              </g>
+              <text x="36" y="32" class="map-label" style="stroke:none">С</text>
+
+              <!-- metro + walking route -->
+              <circle cx="486" cy="76" r="10" fill="#0F0F0E"/>
+              <text x="486" y="80" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="12" fill="#F2EEE5">М</text>
+              <text x="462" y="53" class="map-label">М. КОЖУХОВСКАЯ</text>
+              <path d="M474 84 C436 116 406 138 368 162 C350 174 334 188 324 198" fill="none" stroke="#0F0F0E" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 7"/>
+              <text x="386" y="128" class="map-label" style="font-size:8px">7 МИН</text>
+
+              <!-- pin -->
+              <circle class="map-pulse" cx="320" cy="202" r="25" fill="none" stroke="#0F0F0E" stroke-width="1.2"/>
+              <path d="M310 216 L320 234 L330 216 Z" fill="#0F0F0E"/>
+              <circle cx="320" cy="202" r="19" fill="#0F0F0E"/>
+              <text x="320" y="208" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="18" fill="#F2EEE5">М</text>
+
+              <!-- pin label -->
+              <g>
+                <rect x="344" y="168" width="182" height="46" fill="#0F0F0E"/>
+                <text x="357" y="188" font-family="Oswald, sans-serif" font-weight="600" font-size="15" letter-spacing="1" fill="#F2EEE5">МОНОЛИТ</text>
+                <text x="357" y="203" font-family="'JetBrains Mono', monospace" font-size="8.6" letter-spacing=".7" fill="#F2EEE5" opacity=".72">ЮЖНОПОРТОВАЯ, 14 СТР. 2</text>
+              </g>
+            </svg>
+
+            <div class="map-overlay">
+              <p class="map-kicker">Схема проезда</p>
+              <p class="map-address">Москва, Южнопортовая ул., 14, стр. 2</p>
+              <a class="map-link" href="https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%AE%D0%B6%D0%BD%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D0%BE%D0%B2%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2014" target="_blank" rel="noopener noreferrer">
+                Открыть в Яндекс.Картах
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"></use></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-col footer-contacts">
+          <h3>Контакты</h3>
+          <a class="footer-phone" href="tel:+74951204747">+7 (495) 120-47-47</a>
+          <a href="mailto:hello@monolit-service.ru">hello@monolit-service.ru</a>
+          <address>
+            Москва, Южнопортовая ул.,<br>14, стр. 2
+            <span>м. Кожуховская — 7 минут пешком</span>
+          </address>
+        </div>
+
+        <nav class="footer-col footer-nav-col" aria-label="Разделы сайта">
+          <h3>Разделы</h3>
+          <div class="footer-nav">
+            <a href="#services">Услуги</a>
+            <a href="#about">О сервисе</a>
+            <a href="#works">Работы</a>
+            <a href="#contact">Запись</a>
+            <a href="#top">Наверх</a>
+          </div>
+        </nav>
+
+        <div class="footer-col">
+          <h3>Режим работы</h3>
+          <dl class="footer-hours">
+            <div><dt>Пн–Сб</dt><dd>09:00–21:00</dd></div>
+            <div><dt>Вс</dt><dd>10:00–18:00</dd></div>
+          </dl>
+          <p class="footer-small">Приём автомобилей — до 20:30 в будни и до 17:30 в воскресенье.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> «МОНОЛИТ». Все права защищены.</p>
+        <p>Цены на сайте не являются публичной офертой.</p>
+        <a href="#top">Наверх <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+  <!-- Stock photography: Pexels (photo IDs 3807799, 8986134, 8985667, 8986033, 4116225, 5233268, 9208070, 14908957) -->
+</body>
+</html>
